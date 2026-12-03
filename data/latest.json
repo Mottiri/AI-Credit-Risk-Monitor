@@ -1,53 +1,53 @@
 {
-  "updatedAt": "2026-12-02T17:27+00:00",
+  "updatedAt": "2026-12-03T21:32+00:00",
   "scoreHistory": [
     {
       "date": "2025-11",
-      "score": 64
+      "score": 66
     },
     {
       "date": "2025-12",
-      "score": 64
+      "score": 66
     },
     {
       "date": "2026-01",
-      "score": 64
+      "score": 66
     },
     {
       "date": "2026-02",
-      "score": 64
+      "score": 66
     },
     {
       "date": "2026-03",
-      "score": 64
+      "score": 66
     },
     {
       "date": "2026-04",
-      "score": 64
+      "score": 66
     },
     {
       "date": "2026-05",
-      "score": 64
+      "score": 66
     },
     {
       "date": "2026-06",
-      "score": 64
+      "score": 66
     },
     {
       "date": "2026-07",
-      "score": 55
+      "score": 57
     },
     {
       "date": "2026-08",
-      "score": 55
+      "score": 57
     },
     {
       "date": "2026-09",
-      "score": 55
+      "score": 57
     },
     {
       "date": "2026-10",
-      "score": 54
+      "score": 55
     }
   ],
   "creditYoy": [
@@ -147,7 +147,7 @@
       "key": "prediction",
       "label": "Prediction Market",
       "emoji": "🟢",
-      "value": "AIバブル崩壊予測 12.7%",
+      "value": "AIバブル崩壊予測 11.9%",
       "help": "Polymarket参加者がAIバブル崩壊リスクをどう価格付けしているかを見る市場心理指標です。実体データではないため、総合スコアへの影響は軽めにします。水準よりも24時間・7日での急変を重視します。"
     }
   ],
@@ -173,13 +173,13 @@
       "id": "BAMLH0A0HYM2",
       "name": "ICE BofA High Yield OAS",
       "help": "信用力が低めの企業が借りる時の追加金利です。4%超で投資家がリスクを意識、5.5%超で信用不安がはっきり、7%超でデフォルトや景気悪化を強く織り込む水準です。",
-      "latest": "3.51%",
-      "latestRaw": 3.51,
-      "date": "2026-12-01",
-      "previousChange": "-0.09pt",
-      "previousChangeRaw": -0.0900000000000003,
-      "yoy": "+24.9%",
-      "yoyRaw": 24.911032028469737,
+      "latest": "3.48%",
+      "latestRaw": 3.48,
+      "date": "2026-12-02",
+      "previousChange": "-0.03pt",
+      "previousChangeRaw": -0.029999999999999805,
+      "yoy": "+23.8%",
+      "yoyRaw": 23.843416370106763,
       "risk": "🟢",
       "riskClass": "risk-low",
       "riskScore": 20,
@@ -190,13 +190,13 @@
       "id": "STLFSI4",
       "name": "St. Louis Fed Financial Stress Index",
       "help": "金融市場全体の体温計のような指数です。マイナスなら平常、0超で平均よりストレス高め、0.8超で複数市場に不安、1.6超でかなり強いストレスと見ます。",
-      "latest": "-0.07",
-      "latestRaw": -0.0697,
-      "date": "2026-11-20",
-      "previousChange": "+0.80",
-      "previousChangeRaw": 0.7961,
-      "yoy": "-81.6%",
-      "yoyRaw": -81.62404429211706,
+      "latest": "-0.14",
+      "latestRaw": -0.143,
+      "date": "2026-11-27",
+      "previousChange": "-0.07",
+      "previousChangeRaw": -0.07359999999999998,
+      "yoy": "-62.3%",
+      "yoyRaw": -62.348604528699326,
       "risk": "🟢",
       "riskClass": "risk-low",
       "riskScore": 20,
@@ -207,13 +207,13 @@
       "id": "VIXCLS",
       "name": "CBOE Volatility Index",
       "help": "株式市場の不安度を見る指数です。20超で不安定、30超で投資家がかなり警戒、40超で急落・危機局面に近い水準です。HYスプレッドや金融ストレスと同時に上がると重要です。",
-      "latest": "19.26",
-      "latestRaw": 19.26,
-      "date": "2026-12-01",
-      "previousChange": "-2.70",
-      "previousChangeRaw": -2.6999999999999993,
-      "yoy": "+28.8%",
-      "yoyRaw": 28.829431438127106,
+      "latest": "18.38",
+      "latestRaw": 18.38,
+      "date": "2026-12-02",
+      "previousChange": "-0.88",
+      "previousChangeRaw": -0.8800000000000026,
+      "yoy": "+22.9%",
+      "yoyRaw": 22.94314381270903,
       "risk": "🟢",
       "riskClass": "risk-low",
       "riskScore": 20,
@@ -224,16 +224,16 @@
       "id": "DGS10",
       "name": "10-Year Treasury Yield",
       "help": "米10年国債利回りです。長期の借入コストの目安です。4.5%超で資金調達が重くなり始め、5%超でデータセンター投資の採算に圧力、5.5%超で借金依存の成長にかなり厳しい水準です。",
-      "latest": "4.93%",
-      "latestRaw": 4.93,
-      "date": "2026-11-30",
-      "previousChange": "-0.01pt",
-      "previousChangeRaw": -0.010000000000000675,
-      "yoy": "+22.6%",
-      "yoyRaw": 22.636815920398014,
-      "risk": "🟡",
-      "riskClass": "risk-watch",
-      "riskScore": 45,
+      "latest": "5.07%",
+      "latestRaw": 5.07,
+      "date": "2026-12-02",
+      "previousChange": "+0.01pt",
+      "previousChangeRaw": 0.010000000000000675,
+      "yoy": "+21.3%",
+      "yoyRaw": 21.29186602870814,
+      "risk": "🟠",
+      "riskClass": "risk-high",
+      "riskScore": 70,
       "nextRelease": "Daily",
       "block": "rates"
     },
@@ -241,13 +241,13 @@
       "id": "DGS2",
       "name": "2-Year Treasury Yield",
       "help": "米2年国債利回りです。今後数年の高金利見通しに敏感です。高止まりすると短期借入や借り換えコストが重くなり、AIインフラやprivate creditの負担になります。",
-      "latest": "4.74%",
-      "latestRaw": 4.74,
-      "date": "2026-11-30",
-      "previousChange": "+0.05pt",
-      "previousChangeRaw": 0.04999999999999982,
-      "yoy": "+36.6%",
-      "yoyRaw": 36.59942363112392,
+      "latest": "4.86%",
+      "latestRaw": 4.86,
+      "date": "2026-12-02",
+      "previousChange": "+0.02pt",
+      "previousChangeRaw": 0.020000000000000462,
+      "yoy": "+40.1%",
+      "yoyRaw": 40.05763688760806,
       "risk": "🟡",
       "riskClass": "risk-watch",
       "riskScore": 45,
@@ -258,13 +258,13 @@
       "id": "WTREGEN",
       "name": "Treasury General Account at the Fed",
       "help": "米財務省のFRB口座残高です。TGAが増えると、市場から資金を吸い上げやすくなります。800B超で注意、1T超で高リスク、1.2T超で流動性の重さを強く警戒します。",
-      "latest": "902B",
-      "latestRaw": 902038.0,
-      "date": "2026-11-25",
-      "previousChange": "-15B",
-      "previousChangeRaw": -14575.0,
-      "yoy": "-0.2%",
-      "yoyRaw": -0.15010062054873208,
+      "latest": "963B",
+      "latestRaw": 962700.0,
+      "date": "2026-12-02",
+      "previousChange": "+61B",
+      "previousChangeRaw": 60662.0,
+      "yoy": "+15.0%",
+      "yoyRaw": 14.975886951723737,
       "risk": "🟡",
       "riskClass": "risk-watch",
       "riskScore": 45,
@@ -276,12 +276,12 @@
       "name": "Overnight Reverse Repurchase Agreements",
       "help": "マネーマーケット資金がFRBに退避している残高です。多い時は余剰流動性のクッションになります。250B割れで注意、100B割れで高リスク、25B割れでクッション枯渇を警戒します。",
       "latest": "1B",
-      "latestRaw": 0.57,
-      "date": "2026-12-01",
-      "previousChange": "+0.3B",
-      "previousChangeRaw": 0.32799999999999996,
-      "yoy": "-99.5%",
-      "yoyRaw": -99.46222863774022,
+      "latestRaw": 0.94,
+      "date": "2026-12-03",
+      "previousChange": "+0.1B",
+      "previousChangeRaw": 0.06399999999999995,
+      "yoy": "-99.1%",
+      "yoyRaw": -99.11314898153651,
       "risk": "🔴",
       "riskClass": "risk-danger",
       "riskScore": 90,
@@ -326,9 +326,9 @@
       "id": "HY-OAS-MOMENTUM-3M",
       "name": "High Yield OAS 3M Change",
       "help": "ハイイールドスプレッドの直近3か月の拡大速度（bp）です。スプレッドの水準は危機が表面化するまで低く出やすいため、拡大の速さ自体を先行シグナルとして見ます。+25bpで注意、+50bpで高リスク、+100bpで危険水準です。",
-      "latest": "+86bp / 3M",
-      "latestRaw": 86.0,
-      "date": "2026-12-01",
+      "latest": "+80bp / 3M",
+      "latestRaw": 80.0,
+      "date": "2026-12-02",
       "previousChange": "+8bp / 1M",
       "previousChangeRaw": 8.0,
       "yoy": "n/a",
@@ -584,13 +584,13 @@
       "id": "AI-BASKET-DRAWDOWN",
       "name": "AI Stocks Avg Drawdown from 52w High",
       "help": "AI主要銘柄（NVDA、AVGO、MSFT、GOOGL、META、AMZN、ORCL、PLTR、SMH）の52週高値からの下落率の平均です。前回比はバスケットの1か月騰落率、前年比欄は3か月騰落率を表示します。-25%超で本格的な調整、-35%超で信用市場への波及を警戒します。",
-      "latest": "-26.8%",
-      "latestRaw": -26.81,
-      "date": "2026-12-02",
-      "previousChange": "-2.8%",
-      "previousChangeRaw": -2.77,
-      "yoy": "-9.0%",
-      "yoyRaw": -8.98,
+      "latest": "-27.2%",
+      "latestRaw": -27.21,
+      "date": "2026-12-03",
+      "previousChange": "-5.1%",
+      "previousChangeRaw": -5.11,
+      "yoy": "-11.5%",
+      "yoyRaw": -11.54,
       "risk": "🟠",
       "riskClass": "risk-high",
       "riskScore": 70,
@@ -601,13 +601,13 @@
       "id": "NVDA-DRAWDOWN",
       "name": "NVIDIA Drawdown from 52w High",
       "help": "NVIDIA株価の52週高値からの下落率です。AIインフラ需要の期待が剥落している度合いを価格側から見ます。",
-      "latest": "-37.7%",
-      "latestRaw": -37.66,
-      "date": "2026-12-02",
-      "previousChange": "-24.9%",
-      "previousChangeRaw": -24.92,
-      "yoy": "-32.4%",
-      "yoyRaw": -32.39,
+      "latest": "-38.1%",
+      "latestRaw": -38.13,
+      "date": "2026-12-03",
+      "previousChange": "-27.2%",
+      "previousChangeRaw": -27.15,
+      "yoy": "-34.1%",
+      "yoyRaw": -34.09,
       "risk": "🔴",
       "riskClass": "risk-danger",
       "riskScore": 90,
@@ -618,13 +618,13 @@
       "id": "SMH-DRAWDOWN",
       "name": "Semiconductor ETF (SMH) Drawdown",
       "help": "半導体ETF（SMH）の52週高値からの下落率です。半導体サイクルの価格側の温度計として、SECベースのファンダメンタルズ指標の遅行を補います。",
-      "latest": "-31.8%",
-      "latestRaw": -31.82,
-      "date": "2026-12-02",
-      "previousChange": "-9.9%",
-      "previousChangeRaw": -9.89,
-      "yoy": "-16.8%",
-      "yoyRaw": -16.79,
+      "latest": "-30.2%",
+      "latestRaw": -30.17,
+      "date": "2026-12-03",
+      "previousChange": "-9.5%",
+      "previousChangeRaw": -9.52,
+      "yoy": "-15.1%",
+      "yoyRaw": -15.1,
       "risk": "🟠",
       "riskClass": "risk-high",
       "riskScore": 70,
@@ -635,13 +635,13 @@
       "id": "ORCL-DRAWDOWN",
       "name": "Oracle Drawdown from 52w High",
       "help": "Oracle株価の52週高値からの下落率です。OracleはStargateの資金調達チェーンの中心にいるため、AI債務への市場の見方を映しやすい銘柄です。",
-      "latest": "-57.3%",
-      "latestRaw": -57.26,
-      "date": "2026-12-02",
-      "previousChange": "-10.3%",
-      "previousChangeRaw": -10.29,
-      "yoy": "-26.6%",
-      "yoyRaw": -26.62,
+      "latest": "-57.0%",
+      "latestRaw": -56.97,
+      "date": "2026-12-03",
+      "previousChange": "-14.7%",
+      "previousChangeRaw": -14.66,
+      "yoy": "-30.1%",
+      "yoyRaw": -30.09,
       "risk": "🔴",
       "riskClass": "risk-danger",
       "riskScore": 90,
@@ -652,13 +652,13 @@
       "id": "CRWV-DRAWDOWN",
       "name": "CoreWeave Drawdown (Credit Thermometer)",
       "help": "CoreWeave株価の52週高値からの下落率です。ネオクラウドのCDSは無料データがないため、株価の下落率を信用リスクの体温計として使います。同社は変動金利の債務が大きく、下落率-55%超は市場が信用不安をかなり織り込んでいる目安です。",
-      "latest": "-62.0%",
-      "latestRaw": -61.97,
-      "date": "2026-12-02",
-      "previousChange": "+4.8%",
-      "previousChangeRaw": 4.85,
-      "yoy": "-35.0%",
-      "yoyRaw": -35.03,
+      "latest": "-60.5%",
+      "latestRaw": -60.49,
+      "date": "2026-12-03",
+      "previousChange": "+1.6%",
+      "previousChangeRaw": 1.64,
+      "yoy": "-35.4%",
+      "yoyRaw": -35.41,
       "risk": "🟠",
       "riskClass": "risk-high",
       "riskScore": 70,
@@ -669,77 +669,77 @@
       "id": "POLYMARKET-AI-BUBBLE",
       "name": "AI bubble burst by Dec 31, 2026",
       "help": "Polymarket上のAIバブル崩壊予測です。Yes確率が上がるほど、市場参加者がAI関連の急な調整を意識していることを示します。20%超で注意、35%超で高めの警戒、50%超で予測市場も本格警戒と見ます。24hで+5pt、7日で+10ptのような急上昇は特に重要です。",
-      "latest": "12.7%",
-      "latestRaw": 12.7,
-      "date": "2026-12-02T17:26:08.798962Z",
-      "previousChange": "+0.4pt / 24h",
-      "previousChangeRaw": 0.44999999999999996,
-      "yoy": "-15.3pt / 7d",
-      "yoyRaw": -15.299999999999999,
+      "latest": "11.9%",
+      "latestRaw": 11.95,
+      "date": "2026-12-03T21:29:48.377203Z",
+      "previousChange": "-0.7pt / 24h",
+      "previousChangeRaw": -0.65,
+      "yoy": "-5.5pt / 7d",
+      "yoyRaw": -5.55,
       "risk": "🟢",
       "riskClass": "risk-low",
       "riskScore": 20,
       "nextRelease": "Scheduled",
       "block": "prediction",
-      "volume24h": "$35.5K",
-      "volume1wk": "$180.7K",
-      "totalVolume": "$3.8M",
-      "liquidity": "$41.2K",
-      "bestBid": 0.125,
-      "bestAsk": 0.129,
-      "spread": 0.004,
-      "oneMonthChange": 3.95
+      "volume24h": "$27.2K",
+      "volume1wk": "$170.4K",
+      "totalVolume": "$3.9M",
+      "liquidity": "$42.7K",
+      "bestBid": 0.119,
+      "bestAsk": 0.12,
+      "spread": 0.001,
+      "oneMonthChange": 3.45
     }
   ],
   "macro": {
     "scoreHistory": [
       {
         "date": "2025-11",
-        "score": 25
+        "score": 28
       },
       {
         "date": "2025-12",
-        "score": 33
+        "score": 37
       },
       {
         "date": "2026-01",
-        "score": 25
+        "score": 28
       },
       {
         "date": "2026-02",
-        "score": 25
+        "score": 28
       },
       {
         "date": "2026-03",
-        "score": 33
+        "score": 37
       },
       {
         "date": "2026-04",
-        "score": 33
+        "score": 37
       },
       {
         "date": "2026-05",
-        "score": 42
+        "score": 45
       },
       {
         "date": "2026-06",
-        "score": 33
+        "score": 37
       },
       {
         "date": "2026-07",
-        "score": 33
+        "score": 37
       },
       {
         "date": "2026-08",
-        "score": 33
+        "score": 37
       },
       {
         "date": "2026-09",
-        "score": 42
+        "score": 45
       },
       {
         "date": "2026-10",
-        "score": 41
+        "score": 43
       }
     ],
     "cpiYoy": [
@@ -885,16 +885,16 @@
         "id": "DGS10",
         "name": "10-Year Treasury Yield",
         "help": "株式の割引率に効く長期金利です。4.5%超でバリュエーションの重荷、5%超で成長株に強い圧力、5.5%超でかなり厳しい金利環境と見ます。",
-        "latest": "4.93%",
-        "latestRaw": 4.93,
-        "date": "2026-11-30",
-        "previousChange": "-0.01pt",
-        "previousChangeRaw": -0.010000000000000675,
-        "yoy": "+22.6%",
-        "yoyRaw": 22.636815920398014,
-        "risk": "🟡",
-        "riskClass": "risk-watch",
-        "riskScore": 45,
+        "latest": "5.07%",
+        "latestRaw": 5.07,
+        "date": "2026-12-02",
+        "previousChange": "+0.01pt",
+        "previousChangeRaw": 0.010000000000000675,
+        "yoy": "+21.3%",
+        "yoyRaw": 21.29186602870814,
+        "risk": "🟠",
+        "riskClass": "risk-high",
+        "riskScore": 70,
         "nextRelease": "Daily",
         "block": "rates"
       },
@@ -902,13 +902,13 @@
         "id": "DGS2",
         "name": "2-Year Treasury Yield",
         "help": "政策金利見通しに敏感な短期金利です。高止まりすると利下げ期待が後退し、株式市場には逆風です。4.5%超で注意、5%超で高リスク、5.5%超で危険水準と見ます。",
-        "latest": "4.74%",
-        "latestRaw": 4.74,
-        "date": "2026-11-30",
-        "previousChange": "+0.05pt",
-        "previousChangeRaw": 0.04999999999999982,
-        "yoy": "+36.6%",
-        "yoyRaw": 36.59942363112392,
+        "latest": "4.86%",
+        "latestRaw": 4.86,
+        "date": "2026-12-02",
+        "previousChange": "+0.02pt",
+        "previousChangeRaw": 0.020000000000000462,
+        "yoy": "+40.1%",
+        "yoyRaw": 40.05763688760806,
         "risk": "🟡",
         "riskClass": "risk-watch",
         "riskScore": 45,
@@ -987,13 +987,13 @@
         "id": "ICSA",
         "name": "Initial Jobless Claims",
         "help": "新規失業保険申請件数です。雇用悪化の早めのサインとして見ます。250K超で注意、300K超で高リスク、350K超で景気悪化を強く警戒します。",
-        "latest": "189K",
-        "latestRaw": 189000.0,
-        "date": "2026-11-21",
-        "previousChange": "-13K",
-        "previousChangeRaw": -13000.0,
-        "yoy": "-12.5%",
-        "yoyRaw": -12.5,
+        "latest": "181K",
+        "latestRaw": 181000.0,
+        "date": "2026-11-28",
+        "previousChange": "-10K",
+        "previousChangeRaw": -10000.0,
+        "yoy": "-16.2%",
+        "yoyRaw": -16.20370370370371,
         "risk": "🟢",
         "riskClass": "risk-low",
         "riskScore": 20,
@@ -1021,13 +1021,13 @@
         "id": "T10YIE",
         "name": "10-Year Breakeven Inflation Rate",
         "help": "市場が織り込む10年期待インフレ率です。2.5%超でインフレ期待の高まりに注意、3%超で高リスク、3.5%超で金利上昇圧力を強く警戒します。",
-        "latest": "2.15%",
-        "latestRaw": 2.15,
-        "date": "2026-11-30",
-        "previousChange": "0.00pt",
-        "previousChangeRaw": 0.0,
-        "yoy": "-3.6%",
-        "yoyRaw": -3.58744394618834,
+        "latest": "2.16%",
+        "latestRaw": 2.16,
+        "date": "2026-12-02",
+        "previousChange": "-0.02pt",
+        "previousChangeRaw": -0.020000000000000018,
+        "yoy": "-4.0%",
+        "yoyRaw": -3.9999999999999925,
         "risk": "🟢",
         "riskClass": "risk-low",
         "riskScore": 20,
@@ -1038,13 +1038,13 @@
         "id": "VIXCLS",
         "name": "CBOE Volatility Index",
         "help": "株式市場の不安度を見る指数です。20超で不安定、30超で投資家がかなり警戒、40超で急落・危機局面に近い水準です。",
-        "latest": "19.26",
-        "latestRaw": 19.26,
-        "date": "2026-12-01",
-        "previousChange": "-2.70",
-        "previousChangeRaw": -2.6999999999999993,
-        "yoy": "+28.8%",
-        "yoyRaw": 28.829431438127106,
+        "latest": "18.38",
+        "latestRaw": 18.38,
+        "date": "2026-12-02",
+        "previousChange": "-0.88",
+        "previousChangeRaw": -0.8800000000000026,
+        "yoy": "+22.9%",
+        "yoyRaw": 22.94314381270903,
         "risk": "🟢",
         "riskClass": "risk-low",
         "riskScore": 20,
@@ -1090,51 +1090,51 @@
   "baseScoreHistory": [
     {
       "date": "2025-11",
-      "score": 64
+      "score": 66
     },
     {
       "date": "2025-12",
-      "score": 64
+      "score": 66
     },
     {
       "date": "2026-01",
-      "score": 64
+      "score": 66
     },
     {
       "date": "2026-02",
-      "score": 64
+      "score": 66
     },
     {
       "date": "2026-03",
-      "score": 64
+      "score": 66
     },
     {
       "date": "2026-04",
-      "score": 64
+      "score": 66
     },
     {
       "date": "2026-05",
-      "score": 64
+      "score": 66
     },
     {
       "date": "2026-06",
-      "score": 64
+      "score": 66
     },
     {
       "date": "2026-07",
-      "score": 55
+      "score": 57
     },
     {
       "date": "2026-08",
-      "score": 55
+      "score": 57
     },
     {
       "date": "2026-09",
-      "score": 55
+      "score": 57
     },
     {
       "date": "2026-10",
-      "score": 55
+      "score": 57
     }
   ],
   "externalDataMerged": [
