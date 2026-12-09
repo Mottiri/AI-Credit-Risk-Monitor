@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T07:42+00:00",
+  "updatedAt": "2026-12-09T06:45+00:00",
   "phase": "Capacity Expansion",
   "phaseDescription": "AI需要を背景に供給能力を増やす局面",
   "scoreHistory": [
@@ -226,7 +226,8 @@
       "sevenDayChange": "-4.4%",
       "sevenDayChangeRaw": -4.3746740026584625,
       "thirtyDayChange": "-5.5%",
-      "thirtyDayChangeRaw": -5.541243538816964
+      "thirtyDayChangeRaw": -5.541243538816964,
+      "stale": true
     },
     {
       "id": "TF-DRAM-DDR4-16GB-SPOT",
@@ -250,7 +251,8 @@
       "sevenDayChange": "-3.6%",
       "sevenDayChangeRaw": -3.63036303630363,
       "thirtyDayChange": "-9.7%",
-      "thirtyDayChangeRaw": -9.670234486172113
+      "thirtyDayChangeRaw": -9.670234486172113,
+      "stale": true
     },
     {
       "id": "TF-DRAM-DDR5-SODIMM-CONTRACT",
@@ -274,7 +276,8 @@
       "sevenDayChange": "0.0%",
       "sevenDayChangeRaw": 0.0,
       "thirtyDayChange": "+24.1%",
-      "thirtyDayChangeRaw": 24.06015037593985
+      "thirtyDayChangeRaw": 24.06015037593985,
+      "stale": true
     },
     {
       "id": "TF-NAND-512GB-TLC-SPOT",
@@ -298,7 +301,8 @@
       "sevenDayChange": "-8.2%",
       "sevenDayChangeRaw": -8.174960104453788,
       "thirtyDayChange": "-25.0%",
-      "thirtyDayChangeRaw": -25.019250133270145
+      "thirtyDayChangeRaw": -25.019250133270145,
+      "stale": true
     },
     {
       "id": "TF-NAND-128GB-MLC-CONTRACT",
@@ -322,7 +326,8 @@
       "sevenDayChange": "0.0%",
       "sevenDayChangeRaw": 0.0,
       "thirtyDayChange": "0.0%",
-      "thirtyDayChangeRaw": 0.0
+      "thirtyDayChangeRaw": 0.0,
+      "stale": true
     },
     {
       "id": "HYPERSCALER-BUYER-STRESS",
@@ -330,13 +335,13 @@
       "help": "Microsoft、Amazon、Alphabet、Meta、OracleなどAI投資の買い手側株価と、NVIDIA/Micron/ASMLなど供給側株価の相対パフォーマンスを見ます。買い手側が弱く、供給側だけが強い状態は、AI Capex継続が前提になった歪みとして監視します。",
       "latest": "50/100",
       "latestRaw": 50,
-      "date": "2026-12-08",
-      "previousChange": "Buyer -11.9%",
-      "previousChangeRaw": -11.916617351683337,
-      "yoy": "Supply -26.1%",
-      "yoyRaw": -26.084075162264387,
-      "spread": "-14.2%",
-      "spreadRaw": -14.16745781058105,
+      "date": "2026-12-09",
+      "previousChange": "Buyer -11.1%",
+      "previousChangeRaw": -11.102035649514168,
+      "yoy": "Supply -22.2%",
+      "yoyRaw": -22.171673186555456,
+      "spread": "-11.1%",
+      "spreadRaw": -11.069637537041288,
       "risk": "🟠",
       "riskClass": "risk-high",
       "riskScore": 50,
@@ -977,7 +982,7 @@
     "risks": [
       "在庫圧力スコアは42/100",
       "決算後株価反応スコアは51/100",
-      "買い手側ストレスは50/100、ハイパースケーラー60日平均は-11.9%、供給側60日平均は-26.1%",
+      "買い手側ストレスは50/100、ハイパースケーラー60日平均は-11.1%、供給側60日平均は-22.2%",
       "HBM実価格、SOX/SMH相対パフォーマンスは未接続",
       "TrendForce公開ページの構造変更時は前回成功値を維持",
       "Capex拡大が需要成長を上回る場合は将来の供給過剰に注意"
