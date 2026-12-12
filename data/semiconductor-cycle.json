@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T11:34+00:00",
+  "updatedAt": "2026-12-12T11:51+00:00",
   "phase": "Capacity Expansion",
   "phaseDescription": "AI需要を背景に供給能力を増やす局面",
   "scoreHistory": [
@@ -17,7 +17,7 @@
     },
     {
       "date": "Capacity",
-      "score": 70
+      "score": 69
     }
   ],
   "signals": [
@@ -53,7 +53,7 @@
       "key": "FOUNDRY",
       "label": "Foundry / Packaging",
       "emoji": "🟢",
-      "value": "TSMC月次売上 +59.7%",
+      "value": "TSMC月次売上 +63.5%",
       "help": "TSMC月次売上で先端ファウンドリ需要を見ます。HPC比率、CoWoS能力は今後追加対象です。GPU/HBMの供給制約を見る重要領域です。"
     },
     {
@@ -186,23 +186,23 @@
       "id": "TSMC-MONTHLY-REVENUE",
       "name": "TSMC Monthly Revenue",
       "help": "TSMCの月次売上です。GPU/HBM/AI acceleratorを支える先端ファウンドリ需要の先行確認に使います。前年比の鈍化や前月比マイナスが続く場合は、AI半導体サイクルの勢い低下に注意します。",
-      "latest": "NT$586.9B",
-      "latestRaw": 586890319000.0,
-      "date": "2026-10",
-      "previousChange": "+14.7%",
-      "previousChangeRaw": 14.658949962741477,
-      "yoy": "+59.7%",
-      "yoyRaw": 59.709757600700904,
+      "latest": "NT$561.9B",
+      "latestRaw": 561906541000.0,
+      "date": "2026-11",
+      "previousChange": "-4.3%",
+      "previousChangeRaw": -4.256975654764549,
+      "yoy": "+63.5%",
+      "yoyRaw": 63.52851303685409,
       "risk": "🟢",
       "riskClass": "risk-low",
-      "riskScore": 12,
-      "cycleScore": 88,
+      "riskScore": 29,
+      "cycleScore": 71,
       "nextRelease": "Quarterly",
       "block": "foundry_packaging",
       "source": "TWSE OpenAPI",
       "sourceUrl": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
-      "ytdYoy": "+43.3%",
-      "ytdYoyRaw": 43.29045540365918
+      "ytdYoy": "+45.3%",
+      "ytdYoyRaw": 45.292175159916724
     },
     {
       "id": "TF-DRAM-DDR5-16GB-SPOT",
@@ -213,8 +213,8 @@
       "date": "2026-12-11 18:10 (GMT+8)",
       "previousChange": "-1.8%",
       "previousChangeRaw": -1.79,
-      "yoy": "-8.9%",
-      "yoyRaw": -8.865324845845734,
+      "yoy": "-9.0%",
+      "yoyRaw": -8.965185197483105,
       "risk": "🟠",
       "riskClass": "risk-high",
       "riskScore": 83,
@@ -225,8 +225,8 @@
       "sourceUrl": "https://www.trendforce.com/price/dram/dram_spot",
       "sevenDayChange": "-5.2%",
       "sevenDayChangeRaw": -5.187349782995865,
-      "thirtyDayChange": "-8.9%",
-      "thirtyDayChangeRaw": -8.865324845845734
+      "thirtyDayChange": "-9.0%",
+      "thirtyDayChangeRaw": -8.965185197483105
     },
     {
       "id": "TF-DRAM-DDR4-16GB-SPOT",
@@ -237,8 +237,8 @@
       "date": "2026-12-11 18:10 (GMT+8)",
       "previousChange": "-1.4%",
       "previousChangeRaw": -1.4,
-      "yoy": "-11.7%",
-      "yoyRaw": -11.707713464183023,
+      "yoy": "-11.6%",
+      "yoyRaw": -11.571738014449028,
       "risk": "🟠",
       "riskClass": "risk-high",
       "riskScore": 85,
@@ -249,8 +249,8 @@
       "sourceUrl": "https://www.trendforce.com/price/dram/dram_spot",
       "sevenDayChange": "-3.9%",
       "sevenDayChangeRaw": -3.911564625850339,
-      "thirtyDayChange": "-11.7%",
-      "thirtyDayChangeRaw": -11.707713464183023
+      "thirtyDayChange": "-11.6%",
+      "thirtyDayChangeRaw": -11.571738014449028
     },
     {
       "id": "TF-DRAM-DDR5-SODIMM-CONTRACT",
@@ -330,13 +330,13 @@
       "help": "Microsoft、Amazon、Alphabet、Meta、OracleなどAI投資の買い手側株価と、NVIDIA/Micron/ASMLなど供給側株価の相対パフォーマンスを見ます。買い手側が弱く、供給側だけが強い状態は、AI Capex継続が前提になった歪みとして監視します。",
       "latest": "50/100",
       "latestRaw": 50,
-      "date": "2026-12-11",
-      "previousChange": "Buyer -13.0%",
-      "previousChangeRaw": -12.996330335997431,
-      "yoy": "Supply -24.0%",
-      "yoyRaw": -23.971280831013857,
-      "spread": "-11.0%",
-      "spreadRaw": -10.974950495016426,
+      "date": "2026-12-12",
+      "previousChange": "Buyer -13.7%",
+      "previousChangeRaw": -13.69354846462089,
+      "yoy": "Supply -22.5%",
+      "yoyRaw": -22.54051883584952,
+      "spread": "-8.8%",
+      "spreadRaw": -8.846970371228633,
       "risk": "🟠",
       "riskClass": "risk-high",
       "riskScore": 50,
@@ -966,18 +966,18 @@
     }
   ],
   "analysis": {
-    "main": "現在地は「Capacity Expansion」寄りです。AI需要を背景に供給能力を増やす局面。AI ComputeはNVIDIA/Broadcomの既存データで確認し、Memory/HBMはTrendForceのDRAM/NAND価格とMicronの売上・粗利率・在庫で確認します。DDR5 spotは54.833、NAND 512Gb TLC spotは12.659です。FoundryはTSMC月次売上NT$586.9B、前年比+59.7%で確認します。Micronの売上前年比は+345.7%、粗利率は84.6%です。ガイダンススコアは80/100、決算後株価反応スコアは51/100です。買い手側ストレスは50/100で、ハイパースケーラー株価と供給側株価の乖離を監視します。設備投資・装置企業の売上が強い間は供給能力拡大局面ですが、在庫増と粗利率低下が重なる場合はOverbuild Riskへ警戒を引き上げます。",
+    "main": "現在地は「Capacity Expansion」寄りです。AI需要を背景に供給能力を増やす局面。AI ComputeはNVIDIA/Broadcomの既存データで確認し、Memory/HBMはTrendForceのDRAM/NAND価格とMicronの売上・粗利率・在庫で確認します。DDR5 spotは54.833、NAND 512Gb TLC spotは12.659です。FoundryはTSMC月次売上NT$561.9B、前年比+63.5%で確認します。Micronの売上前年比は+345.7%、粗利率は84.6%です。ガイダンススコアは80/100、決算後株価反応スコアは51/100です。買い手側ストレスは50/100で、ハイパースケーラー株価と供給側株価の乖離を監視します。設備投資・装置企業の売上が強い間は供給能力拡大局面ですが、在庫増と粗利率低下が重なる場合はOverbuild Riskへ警戒を引き上げます。",
     "up": [
       "AI Computeスコアは79/100",
       "Memory/HBMスコアは57/100",
       "Equipment/Capacityスコアは76/100",
-      "Foundry/Packagingスコアは88/100",
+      "Foundry/Packagingスコアは71/100",
       "Guidanceスコアは80/100"
     ],
     "risks": [
       "在庫圧力スコアは42/100",
       "決算後株価反応スコアは51/100",
-      "買い手側ストレスは50/100、ハイパースケーラー60日平均は-13.0%、供給側60日平均は-24.0%",
+      "買い手側ストレスは50/100、ハイパースケーラー60日平均は-13.7%、供給側60日平均は-22.5%",
       "HBM実価格、SOX/SMH相対パフォーマンスは未接続",
       "TrendForce公開ページの構造変更時は前回成功値を維持",
       "Capex拡大が需要成長を上回る場合は将来の供給過剰に注意"
