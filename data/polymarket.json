@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-12T11:50+00:00",
+  "updatedAt": "2026-12-15T16:01+00:00",
   "source": "Polymarket Gamma API",
   "sourceUrl": "https://polymarket.com/event/ai-bubble-burst-by?outcomeIndex=0",
   "signal": {
     "key": "prediction",
     "label": "Prediction Market",
     "emoji": "🟠",
-    "value": "AIバブル崩壊予測 51.5%",
+    "value": "AIバブル崩壊予測 86.1%",
     "help": "Polymarket参加者がAIバブル崩壊リスクをどう価格付けしているかを見る市場心理指標です。実体データではないため、総合スコアへの影響は軽めにします。水準よりも24時間・7日での急変を重視します。"
   },
   "indicators": [
@@ -14,34 +14,29 @@
       "id": "POLYMARKET-AI-BUBBLE",
       "name": "AI bubble burst by Dec 31, 2026",
       "help": "Polymarket上のAIバブル崩壊予測です。Yes確率が上がるほど、市場参加者がAI関連の急な調整を意識していることを示します。20%超で注意、35%超で高めの警戒、50%超で予測市場も本格警戒と見ます。24hで+5pt、7日で+10ptのような急上昇は特に重要です。",
-      "latest": "51.5%",
-      "latestRaw": 51.5,
-      "date": "2026-12-12T11:49:51.57569Z",
-      "previousChange": "-12.6pt / 24h",
-      "previousChangeRaw": -12.6,
-      "yoy": "+23.7pt / 7d",
-      "yoyRaw": 23.7,
+      "latest": "86.1%",
+      "latestRaw": 86.05000000000001,
+      "date": "2026-12-15T15:59:32.537284Z",
+      "previousChange": "+38.8pt / 24h",
+      "previousChangeRaw": 38.800000000000004,
+      "yoy": "+52.5pt / 7d",
+      "yoyRaw": 52.5,
       "risk": "🟠",
       "riskClass": "risk-high",
       "riskScore": 90,
       "nextRelease": "Scheduled",
       "block": "prediction",
-      "volume24h": "$54.4K",
-      "volume1wk": "$295.6K",
-      "totalVolume": "$4.2M",
-      "liquidity": "$18.7K",
-      "bestBid": 0.503,
-      "bestAsk": 0.527,
-      "spread": 0.024,
-      "oneMonthChange": 39.050000000000004
+      "volume24h": "$94.5K",
+      "volume1wk": "$419.8K",
+      "totalVolume": "$4.4M",
+      "liquidity": "$29.2K",
+      "bestBid": 0.858,
+      "bestAsk": 0.863,
+      "spread": 0.005,
+      "oneMonthChange": 78.45
     }
   ],
   "history": [
-    {
-      "date": "2026-08-07",
-      "probability": 14.0,
-      "volume24h": 592.02
-    },
     {
       "date": "2026-08-10",
       "probability": 12.35,
@@ -486,6 +481,11 @@
       "date": "2026-12-12",
       "probability": 51.5,
       "volume24h": 54379.49
+    },
+    {
+      "date": "2026-12-15",
+      "probability": 86.05,
+      "volume24h": 94473.13
     }
   ]
 }
